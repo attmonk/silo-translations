@@ -124969,6 +124969,258 @@
       "web"
     ]
   },
+  "web.admin.supportChat.admissionKey": "Worker-to-Silo key",
+  "@web.admin.supportChat.admissionKey": {
+    "description": "Label for the credential the worker uses to read Silo configuration and check admission.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.bot": "Support bot account",
+  "@web.admin.supportChat.bot": {
+    "description": "Label for the dedicated support bot Matrix user ID.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.botHelp": "Use a dedicated Matrix account on this server.",
+  "@web.admin.supportChat.botHelp": {
+    "description": "Help text for the support bot account field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.conflict": "These settings changed in another session. Reload before saving.",
+  "@web.admin.supportChat.conflict": {
+    "description": "Error when a stale support configuration ETag is rejected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.connection": "Connection",
+  "@web.admin.supportChat.connection": {
+    "description": "Heading for Matrix and support worker connection settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.copied": "Key copied",
+  "@web.admin.supportChat.copied": {
+    "description": "Status after copying a generated service credential.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.copy": "Copy key",
+  "@web.admin.supportChat.copy": {
+    "description": "Button copying one generated service key to the clipboard.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.copyFailed": "Could not copy the key. Select and copy it manually.",
+  "@web.admin.supportChat.copyFailed": {
+    "description": "Error if the clipboard API is unavailable or rejected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.credentials": "Worker credentials",
+  "@web.admin.supportChat.credentials": {
+    "description": "Heading for the two directional support worker service credentials.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.description": "Connect your Matrix server and support agent.",
+  "@web.admin.supportChat.description": {
+    "description": "Admin settings page description and search result for support chat configuration.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.element": "Element URL",
+  "@web.admin.supportChat.element": {
+    "description": "Label for the HTTPS origin of the standalone Element web client.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.elementHelp": "The HTTPS origin users open for standalone chat.",
+  "@web.admin.supportChat.elementHelp": {
+    "description": "Help text for the Element client origin field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.enabled": "Enable support chat",
+  "@web.admin.supportChat.enabled": {
+    "description": "Toggle allowing linked Silo profiles to open private support conversations.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.enabledHelp": "Enable after the worker and encrypted devices are connected and verified.",
+  "@web.admin.supportChat.enabledHelp": {
+    "description": "Help text for the support chat enable toggle.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.generated": "Save your generated keys",
+  "@web.admin.supportChat.generated": {
+    "description": "Heading for service credentials shown once after a configuration save.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.generatedHelp": "Store these keys securely for the worker connection. They will not be shown again.",
+  "@web.admin.supportChat.generatedHelp": {
+    "description": "Help text beside newly generated service keys.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.homeserver": "Matrix homeserver URL",
+  "@web.admin.supportChat.homeserver": {
+    "description": "Label for the HTTPS origin of the Matrix Client-Server API.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.homeserverHelp": "The HTTPS origin of your Matrix server, without a path.",
+  "@web.admin.supportChat.homeserverHelp": {
+    "description": "Help text for the Matrix API homeserver origin field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.identityChange": "Changing the Matrix server, bot account or worker URL removes existing chat links and requires new enrollment.",
+  "@web.admin.supportChat.identityChange": {
+    "description": "Persistent help text explaining which connection changes invalidate user links.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.keysHelp": "Leave blank to keep a saved key. A missing key is generated when you save. Use a different key for each direction.",
+  "@web.admin.supportChat.keysHelp": {
+    "description": "Help text for service credential fields. These are not Matrix login or device keys.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.keysSaved": "I saved these keys",
+  "@web.admin.supportChat.keysSaved": {
+    "description": "Button dismissing the newly generated key display after the administrator stored them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.loadFailed": "Could not load support chat settings.",
+  "@web.admin.supportChat.loadFailed": {
+    "description": "Error when reading support chat configuration fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.openElement": "Open Element",
+  "@web.admin.supportChat.openElement": {
+    "description": "Admin action opening the saved standalone Matrix client for device enrollment.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.reload": "Reload settings",
+  "@web.admin.supportChat.reload": {
+    "description": "Button re-reading saved support chat settings after a failure or edit conflict.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.saveFailed": "Could not confirm the save. Reload the settings before trying again.",
+  "@web.admin.supportChat.saveFailed": {
+    "description": "Error after an uncertain support chat settings save. Automatic retries are forbidden.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.saved": "Support chat settings saved.",
+  "@web.admin.supportChat.saved": {
+    "description": "Success status after a support chat configuration save.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.serverName": "Matrix server name",
+  "@web.admin.supportChat.serverName": {
+    "description": "Label for the server-name part of Matrix user IDs, which may differ from the homeserver host.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.serverNameHelp": "The part after the colon in your Matrix user IDs.",
+  "@web.admin.supportChat.serverNameHelp": {
+    "description": "Help text for the Matrix server name field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.servicesHelp": "Matrix and the agent worker run as separate services. Their shared connection settings are managed here.",
+  "@web.admin.supportChat.servicesHelp": {
+    "description": "Explanation on the admin support chat page of Silo ownership and external services.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.stored": "Key stored",
+  "@web.admin.supportChat.stored": {
+    "description": "Status indicating that a service credential is already stored without exposing it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.title": "Support chat",
+  "@web.admin.supportChat.title": {
+    "description": "Admin settings page title and navigation entry for configuring Matrix support chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.verification": "Encrypted device verification",
+  "@web.admin.supportChat.verification": {
+    "description": "Heading for support device enrollment prerequisites.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.verificationHelp": "Verify your browser with Element and verify the support bot in the private conversation. A signed bot device alone does not verify the bot account.",
+  "@web.admin.supportChat.verificationHelp": {
+    "description": "Help text explaining the two Matrix trust requirements without implying enrollment is complete.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.worker": "Support worker URL",
+  "@web.admin.supportChat.worker": {
+    "description": "Label for the private authenticated HTTPS origin of the support agent worker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.workerHelp": "The HTTPS origin of the support worker connected to your agent.",
+  "@web.admin.supportChat.workerHelp": {
+    "description": "Help text for the support worker origin field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.workerKey": "Silo-to-worker key",
+  "@web.admin.supportChat.workerKey": {
+    "description": "Label for the credential Silo uses when requesting work from the support worker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.actions.runNow": "Run Now",
   "@web.admin.tasks.actions.runNow": {
     "description": "Web admin, Scheduled Tasks page and task detail page: button that starts a task run immediately.",
