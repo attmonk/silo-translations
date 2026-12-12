@@ -95433,6 +95433,13 @@
       "web"
     ]
   },
+  "web.admin.nodes.addMac.button": "Add a Mac",
+  "@web.admin.nodes.addMac.button": {
+    "description": "Web admin, Stream Nodes page: button that opens the dialog for adding a Mac as a transcode node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.nodes.addMac.cancelPairing": "Cancel pairing",
   "@web.admin.nodes.addMac.cancelPairing": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that cancels the pairing so the command stops working.",
@@ -95513,6 +95520,13 @@
   "web.admin.nodes.addMac.create": "Create pairing",
   "@web.admin.nodes.addMac.create": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that creates the one-time pairing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.description": "Use a Mac with Apple silicon as a transcode node. It converts video with its own hardware.",
+  "@web.admin.nodes.addMac.description": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line under the title.",
     "x-platforms": [
       "web"
     ]
@@ -95659,6 +95673,13 @@
   "web.admin.nodes.addMac.terminalTab": "Terminal",
   "@web.admin.nodes.addMac.terminalTab": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: tab with the command to paste into the Mac's Terminal app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.title": "Add a Mac",
+  "@web.admin.nodes.addMac.title": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: dialog title.",
     "x-platforms": [
       "web"
     ]
