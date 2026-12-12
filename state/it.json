@@ -89767,6 +89767,222 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.supportChat.admissionKey": {
+    "source": "115d5c1dfa704d0f",
+    "value": "300f3baa64f4e918",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.bot": {
+    "source": "ff4d2bd37940c946",
+    "value": "465d01643c3f92ce",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.botHelp": {
+    "source": "d743984f1593e1de",
+    "value": "5030c5d76258a47b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.conflict": {
+    "source": "97e63b421c484b6d",
+    "value": "ab81923a76dafb62",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.connection": {
+    "source": "301d5cac7e806bd1",
+    "value": "5d9316922f3ff5b4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.copied": {
+    "source": "78c4d07f7fc4f06a",
+    "value": "77d1e995a6b1aeb8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.copy": {
+    "source": "1b8b5ae60a365c6e",
+    "value": "ba015aefac7708e5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.copyFailed": {
+    "source": "07093c4a94e60b33",
+    "value": "e91cfebddad7f1ed",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.credentials": {
+    "source": "ccf7168c152573f6",
+    "value": "869f44fe254bb704",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.description": {
+    "source": "9fbbadadba2700bb",
+    "value": "5c36991c9ef425dd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.element": {
+    "source": "6f77261b733654ec",
+    "value": "35f6fba39ceaac3f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.elementHelp": {
+    "source": "1ca111a08ce771d3",
+    "value": "6d5c7b3a45ad8148",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.enabled": {
+    "source": "309cee6add1a92b9",
+    "value": "d40d11f45f6b1d63",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.enabledHelp": {
+    "source": "7f86eb4a42428590",
+    "value": "e6807d3ef0633169",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.generated": {
+    "source": "7eafac56904eab69",
+    "value": "b502788b952497a0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.generatedHelp": {
+    "source": "6c2959584b06f6b7",
+    "value": "a1d2308c8bd5aff1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.homeserver": {
+    "source": "599cfdf253c70c7e",
+    "value": "be09af2ebd1fae08",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.homeserverHelp": {
+    "source": "98915e4e0cb8ecbb",
+    "value": "ceedf2d0779ae45a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.identityChange": {
+    "source": "c162f06c978b5d0d",
+    "value": "9b8914ed6333d713",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.keysHelp": {
+    "source": "aa5c5bf3bbb45880",
+    "value": "53c018fd00cbc33e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.keysSaved": {
+    "source": "d3cccb16fa8021be",
+    "value": "551d546c76a21302",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.loadFailed": {
+    "source": "0e0ab08452614c92",
+    "value": "8cc8776f52bb699c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.openElement": {
+    "source": "4b3bd03c06769f92",
+    "value": "75b450882a2cd90c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.reload": {
+    "source": "eb36828d04b32f59",
+    "value": "f5e7458d88a88e25",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.saveFailed": {
+    "source": "0a5648499c07bb5a",
+    "value": "920f2b8e559b487f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.saved": {
+    "source": "fb9cb273fb40a606",
+    "value": "a89cfe83e14793d2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.serverName": {
+    "source": "0cb0a191594bb499",
+    "value": "09d691e2984c9d84",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.serverNameHelp": {
+    "source": "ff416023e244926a",
+    "value": "6bb18643db61c859",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.servicesHelp": {
+    "source": "c1bf401e36383c08",
+    "value": "608e525ea9e42620",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.stored": {
+    "source": "5578f8b3ad39ed31",
+    "value": "cffe34f2da1d13ee",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.title": {
+    "source": "7567a2ebf3aea34c",
+    "value": "75b112beffbea25b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.verification": {
+    "source": "9fba22086a1e7d67",
+    "value": "e5ba185eeff41261",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.verificationHelp": {
+    "source": "f582afe780a8c58d",
+    "value": "35073925196e0112",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.worker": {
+    "source": "76b386a49566fbb2",
+    "value": "04f56e53be9c223d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.workerHelp": {
+    "source": "96af27ad337bc84a",
+    "value": "949d83b3bd3f45f9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.supportChat.workerKey": {
+    "source": "4b0fd6eb47048113",
+    "value": "85cc2555d13bb3ce",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.tasks.actions.runNow": {
     "source": "637b983a20cd42cb",
     "value": "4f458a71b3173437",
