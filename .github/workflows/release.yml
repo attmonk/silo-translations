@@ -20,19 +20,26 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   release:
     runs-on: ubuntu-24.04
     env:
-      GH_TOKEN: ${{ github.token }}
       # The commit this run publishes: the pushed one, or the one a manual run names.
       RELEASE_SHA: ${{ inputs.sha || github.sha }}
     steps:
+      - uses: actions/create-github-app-token@v2
+        id: app-token
+        with:
+          app-id: "5324952"
+          private-key: ${{ secrets.ATTMONK_CI_APPKEY || secrets.ATTMONK_CI_APP_KEY }}
+          owner: attmonk
+          repositories: silo-translations
       - uses: actions/checkout@v5
         with:
           ref: ${{ env.RELEASE_SHA }}
+          token: ${{ steps.app-token.outputs.token }}
           # The check below needs main's history to tell whether the commit is on it.
           fetch-depth: 0
       - name: Check the commit is on main
@@ -57,6 +64,8 @@ jobs:
       - run: make ci
       - name: Version
         id: version
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           # The date comes from the commit, not the run, so a rerun after midnight UTC finds the
           # release the first run made.
@@ -87,6 +96,7 @@ jobs:
       - name: Publish
         if: steps.version.outputs.exists != 'true'
         env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           VERSION: ${{ steps.version.outputs.version }}
         run: |
           # A release for a commit main has moved past (a manual run for a missed merge, or a
