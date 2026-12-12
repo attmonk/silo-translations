@@ -95961,6 +95961,252 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.attmonk.supportChat.browserUnavailable": {
+    "source": "e4ea99285187e59b",
+    "value": "c08ec91dccaf67c7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.compare": {
+    "source": "209468cca25891f5",
+    "value": "3df82aa6ee8f4610",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.confirmUnlink": {
+    "source": "a85963fda35e7b26",
+    "value": "313f23f7cb646cdc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.createRoom": {
+    "source": "e90109aaa18cfce1",
+    "value": "15b2d6435883f55b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.device": {
+    "source": "ca20dbc5af7bb0f4",
+    "value": "613f29dea10f8077",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.deviceKey": {
+    "source": "43381b8f821ffc3f",
+    "value": "8de0105b61cdf5e5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.empty": {
+    "source": "fc3c2a90c81b0a7f",
+    "value": "a6e1af4daf48db0a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.failed": {
+    "source": "888fdfa6d758c1da",
+    "value": "2462f525cf8f24e2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.historyHelp": {
+    "source": "b4e49515f4822d76",
+    "value": "89f11d214f2e5abb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.link": {
+    "source": "aa9bd0fd012ef82e",
+    "value": "539ccd2a936a65f5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.linkHelp": {
+    "source": "b3423a0f771be1d5",
+    "value": "dfbc871775fa079e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.loadOlder": {
+    "source": "28eed1b62b0421ac",
+    "value": "d55901a1acaaf64b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.message": {
+    "source": "1cee508494225915",
+    "value": "3220858983103f4b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.mismatch": {
+    "source": "2740463632325a9c",
+    "value": "66429a9deaf37235",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.numbersDiffer": {
+    "source": "d739ed157f513597",
+    "value": "8073f1ce5eefcdb0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.numbersMatch": {
+    "source": "0d98012285deaa2d",
+    "value": "3ef704cdcdf27d42",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.openElement": {
+    "source": "97b02df953a0ec67",
+    "value": "98fd3656f5a380e4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.otherTab": {
+    "source": "f4bbf8ad71a2fc91",
+    "value": "aa86930f20a9c3a1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.recover": {
+    "source": "984edba2dfe93f7e",
+    "value": "695261dc29ca79d1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.recovered": {
+    "source": "5124e597cfcc0b84",
+    "value": "8453080c9ffe2b07",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.recoveryHelp": {
+    "source": "2283f8d8ab48a7d4",
+    "value": "6300c7b42c78315b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.recoveryKey": {
+    "source": "ebb5201125c329b6",
+    "value": "bce272b18fb7daf0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.refresh": {
+    "source": "20ecaac61828d423",
+    "value": "304bc0d0485ac8f0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.send": {
+    "source": "625af757aa386f0b",
+    "value": "56c57edf5258d932",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.sendFailed": {
+    "source": "4184d522dad89606",
+    "value": "b616d8e03e2512f6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.signIn": {
+    "source": "ab87c05db20e1bb1",
+    "value": "122a84aec50f556f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.signOut": {
+    "source": "86802893ccf1b9d0",
+    "value": "6dee5d65193ef8bd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.signedIn": {
+    "source": "2f079150532921ed",
+    "value": "7310f81512020905",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.subtitle": {
+    "source": "c628bbcce0e421be",
+    "value": "0960e477e37407d8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.title": {
+    "source": "c7a18aa086e3b8b3",
+    "value": "5bb77a5b46f12cbc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.trustRequired": {
+    "source": "690e099887cbedf1",
+    "value": "a2c146e1d4f0af8c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.unavailable": {
+    "source": "efe4233c7354e6f7",
+    "value": "b5f2a2cf530bdbd8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.undecryptable": {
+    "source": "3106df4c313ba890",
+    "value": "ed04e80a6de8651e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.unlink": {
+    "source": "9252757def5e6514",
+    "value": "449726b5f41ca2a8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.unlinkHelp": {
+    "source": "8d2dd30188df036d",
+    "value": "1c892b8760f6b367",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.unsafeRoom": {
+    "source": "b59c386be08a16d4",
+    "value": "c21e5be8156eda44",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.verified": {
+    "source": "2a4da5af9c5ea228",
+    "value": "8f4f2592a51573a2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.verify": {
+    "source": "52da4a2215e1e7bd",
+    "value": "4f9d8728c183fa82",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.verifyHelp": {
+    "source": "81048e1f3929184b",
+    "value": "34c2e90fc1d4ab56",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.verifyPending": {
+    "source": "98420d1f30039298",
+    "value": "0f586531b54ba9aa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.attmonk.supportChat.waitingRoom": {
+    "source": "4323098a21ce62cb",
+    "value": "50ef00f2d34f41e7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.audiobooks.chapter.fallbackTitle": {
     "source": "89b2da25ffc38ac9",
     "value": "1d733b9a322f7aeb",
