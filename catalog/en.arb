@@ -111998,6 +111998,258 @@
       "web"
     ]
   },
+  "web.admin.supportChat.admissionKey": "Worker-to-Silo key",
+  "@web.admin.supportChat.admissionKey": {
+    "description": "Label for the credential the worker uses to read Silo configuration and check admission.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.bot": "Support bot account",
+  "@web.admin.supportChat.bot": {
+    "description": "Label for the dedicated support bot Matrix user ID.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.botHelp": "Use a dedicated Matrix account on this server.",
+  "@web.admin.supportChat.botHelp": {
+    "description": "Help text for the support bot account field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.conflict": "These settings changed in another session. Reload before saving.",
+  "@web.admin.supportChat.conflict": {
+    "description": "Error when a stale support configuration ETag is rejected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.connection": "Connection",
+  "@web.admin.supportChat.connection": {
+    "description": "Heading for Matrix and support worker connection settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.copied": "Key copied",
+  "@web.admin.supportChat.copied": {
+    "description": "Status after copying a generated service credential.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.copy": "Copy key",
+  "@web.admin.supportChat.copy": {
+    "description": "Button copying one generated service key to the clipboard.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.copyFailed": "Could not copy the key. Select and copy it manually.",
+  "@web.admin.supportChat.copyFailed": {
+    "description": "Error if the clipboard API is unavailable or rejected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.credentials": "Worker credentials",
+  "@web.admin.supportChat.credentials": {
+    "description": "Heading for the two directional support worker service credentials.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.description": "Connect your Matrix server and support agent.",
+  "@web.admin.supportChat.description": {
+    "description": "Admin settings page description and search result for support chat configuration.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.element": "Element URL",
+  "@web.admin.supportChat.element": {
+    "description": "Label for the HTTPS origin of the standalone Element web client.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.elementHelp": "The HTTPS origin users open for standalone chat.",
+  "@web.admin.supportChat.elementHelp": {
+    "description": "Help text for the Element client origin field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.enabled": "Enable support chat",
+  "@web.admin.supportChat.enabled": {
+    "description": "Toggle allowing linked Silo profiles to open private support conversations.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.enabledHelp": "Enable after the worker and encrypted devices are connected and verified.",
+  "@web.admin.supportChat.enabledHelp": {
+    "description": "Help text for the support chat enable toggle.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.generated": "Save your generated keys",
+  "@web.admin.supportChat.generated": {
+    "description": "Heading for service credentials shown once after a configuration save.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.generatedHelp": "Store these keys securely for the worker connection. They will not be shown again.",
+  "@web.admin.supportChat.generatedHelp": {
+    "description": "Help text beside newly generated service keys.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.homeserver": "Matrix homeserver URL",
+  "@web.admin.supportChat.homeserver": {
+    "description": "Label for the HTTPS origin of the Matrix Client-Server API.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.homeserverHelp": "The HTTPS origin of your Matrix server, without a path.",
+  "@web.admin.supportChat.homeserverHelp": {
+    "description": "Help text for the Matrix API homeserver origin field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.identityChange": "Changing the Matrix server, bot account or worker URL removes existing chat links and requires new enrollment.",
+  "@web.admin.supportChat.identityChange": {
+    "description": "Persistent help text explaining which connection changes invalidate user links.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.keysHelp": "Leave blank to keep a saved key. A missing key is generated when you save. Use a different key for each direction.",
+  "@web.admin.supportChat.keysHelp": {
+    "description": "Help text for service credential fields. These are not Matrix login or device keys.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.keysSaved": "I saved these keys",
+  "@web.admin.supportChat.keysSaved": {
+    "description": "Button dismissing the newly generated key display after the administrator stored them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.loadFailed": "Could not load support chat settings.",
+  "@web.admin.supportChat.loadFailed": {
+    "description": "Error when reading support chat configuration fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.openElement": "Open Element",
+  "@web.admin.supportChat.openElement": {
+    "description": "Admin action opening the saved standalone Matrix client for device enrollment.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.reload": "Reload settings",
+  "@web.admin.supportChat.reload": {
+    "description": "Button re-reading saved support chat settings after a failure or edit conflict.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.saveFailed": "Could not confirm the save. Reload the settings before trying again.",
+  "@web.admin.supportChat.saveFailed": {
+    "description": "Error after an uncertain support chat settings save. Automatic retries are forbidden.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.saved": "Support chat settings saved.",
+  "@web.admin.supportChat.saved": {
+    "description": "Success status after a support chat configuration save.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.serverName": "Matrix server name",
+  "@web.admin.supportChat.serverName": {
+    "description": "Label for the server-name part of Matrix user IDs, which may differ from the homeserver host.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.serverNameHelp": "The part after the colon in your Matrix user IDs.",
+  "@web.admin.supportChat.serverNameHelp": {
+    "description": "Help text for the Matrix server name field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.servicesHelp": "Matrix and the agent worker run as separate services. Their shared connection settings are managed here.",
+  "@web.admin.supportChat.servicesHelp": {
+    "description": "Explanation on the admin support chat page of Silo ownership and external services.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.stored": "Key stored",
+  "@web.admin.supportChat.stored": {
+    "description": "Status indicating that a service credential is already stored without exposing it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.title": "Support chat",
+  "@web.admin.supportChat.title": {
+    "description": "Admin settings page title and navigation entry for configuring Matrix support chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.verification": "Encrypted device verification",
+  "@web.admin.supportChat.verification": {
+    "description": "Heading for support device enrollment prerequisites.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.verificationHelp": "Verify your browser with Element and verify the support bot in the private conversation. A signed bot device alone does not verify the bot account.",
+  "@web.admin.supportChat.verificationHelp": {
+    "description": "Help text explaining the two Matrix trust requirements without implying enrollment is complete.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.worker": "Support worker URL",
+  "@web.admin.supportChat.worker": {
+    "description": "Label for the private authenticated HTTPS origin of the support agent worker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.workerHelp": "The HTTPS origin of the support worker connected to your agent.",
+  "@web.admin.supportChat.workerHelp": {
+    "description": "Help text for the support worker origin field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.workerKey": "Silo-to-worker key",
+  "@web.admin.supportChat.workerKey": {
+    "description": "Label for the credential Silo uses when requesting work from the support worker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.actions.runNow": "Run Now",
   "@web.admin.tasks.actions.runNow": {
     "description": "Web admin, Scheduled Tasks page and task detail page: button that starts a task run immediately.",
@@ -119742,6 +119994,311 @@
   "web.admin.users.setPasswordDialog.title": "Set a password",
   "@web.admin.users.setPasswordDialog.title": {
     "description": "Web: admin set password dialog (for an account without password sign-in): title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.browserUnavailable": "This browser cannot safely open encrypted chat. Use Element instead.",
+  "@web.attmonk.supportChat.browserUnavailable": {
+    "description": "Message when secure-context storage or browser locks are unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.compare": "Compare numbers",
+  "@web.attmonk.supportChat.compare": {
+    "description": "Button starting decimal SAS verification once the other device is ready.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.confirmUnlink": "Unlink this account?",
+  "@web.attmonk.supportChat.confirmUnlink": {
+    "description": "Confirmation dialog title for unlinking a Matrix identity.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.createRoom": "Start a conversation",
+  "@web.attmonk.supportChat.createRoom": {
+    "description": "Button requesting the canonical private support room.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.device": "This device: {device}",
+  "@web.attmonk.supportChat.device": {
+    "description": "Identity shown for enrolling this browser device. device is the Matrix device ID.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "DEVICE123"
+      }
+    }
+  },
+  "web.attmonk.supportChat.deviceKey": "Device fingerprint: {key}",
+  "@web.attmonk.supportChat.deviceKey": {
+    "description": "Public device Ed25519 key displayed for independent staging verification. key is the public key.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "key": {
+        "type": "String",
+        "example": "AbCdEf"
+      }
+    }
+  },
+  "web.attmonk.supportChat.empty": "Send a message to start the conversation.",
+  "@web.attmonk.supportChat.empty": {
+    "description": "Empty state for an encrypted room with no text messages.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.failed": "Chat could not finish that action. Check your connection and try again.",
+  "@web.attmonk.supportChat.failed": {
+    "description": "Generic safe error without credentials, provider messages or server payloads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.historyHelp": "Some earlier messages may need your recovery key or a verified Element device.",
+  "@web.attmonk.supportChat.historyHelp": {
+    "description": "Explanation above encrypted history recovery controls.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.link": "Link this Matrix account",
+  "@web.attmonk.supportChat.link": {
+    "description": "Button to prove control and link the signed-in Matrix account to the active Silo profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.linkHelp": "Link only your own Matrix account. This connects it to your current Silo profile.",
+  "@web.attmonk.supportChat.linkHelp": {
+    "description": "Consent explanation before account linking.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.loadOlder": "Load earlier messages",
+  "@web.attmonk.supportChat.loadOlder": {
+    "description": "Button loading an earlier page of encrypted room history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.message": "Message",
+  "@web.attmonk.supportChat.message": {
+    "description": "Label for the support chat message composer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.mismatch": "This Matrix account does not match the linked account. Sign out of chat and use the linked account.",
+  "@web.attmonk.supportChat.mismatch": {
+    "description": "Error when the browser Matrix identity differs from the Silo link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.numbersDiffer": "The numbers are different",
+  "@web.attmonk.supportChat.numbersDiffer": {
+    "description": "Button rejecting a SAS verification mismatch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.numbersMatch": "The numbers match",
+  "@web.attmonk.supportChat.numbersMatch": {
+    "description": "Button confirming that the SAS numbers match the trusted device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.openElement": "Open in Element",
+  "@web.attmonk.supportChat.openElement": {
+    "description": "Link opening the same canonical support room in the configured Element client.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.otherTab": "Chat is already open in another tab. Close it there before continuing here.",
+  "@web.attmonk.supportChat.otherTab": {
+    "description": "State when another tab holds the exclusive lock on the same Matrix encryption store.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.recover": "Recover encrypted history",
+  "@web.attmonk.supportChat.recover": {
+    "description": "Button reading existing secret storage and restoring the encrypted room key backup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.recovered": "Encrypted history recovered.",
+  "@web.attmonk.supportChat.recovered": {
+    "description": "Status after the existing Matrix key backup was successfully restored.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.recoveryHelp": "Use the recovery key from your Matrix account. It stays in this tab and is not sent to Silo.",
+  "@web.attmonk.supportChat.recoveryHelp": {
+    "description": "Explanation beside the Matrix recovery key field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.recoveryKey": "Recovery key",
+  "@web.attmonk.supportChat.recoveryKey": {
+    "description": "Label for the Matrix secret-storage recovery key input.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.refresh": "Check connection",
+  "@web.attmonk.supportChat.refresh": {
+    "description": "Button rechecking current Silo support and Matrix room state.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.send": "Send message",
+  "@web.attmonk.supportChat.send": {
+    "description": "Button sending an encrypted text message to the canonical support room.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.sendFailed": "The message was not confirmed. Check the conversation before sending it again.",
+  "@web.attmonk.supportChat.sendFailed": {
+    "description": "Message after an uncertain encrypted send; no automatic application-level resend.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.signIn": "Sign in to Matrix",
+  "@web.attmonk.supportChat.signIn": {
+    "description": "Button that opens the approved Matrix authorization server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.signOut": "Sign out of chat",
+  "@web.attmonk.supportChat.signOut": {
+    "description": "Button that revokes this browser Matrix device and clears local credentials.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.signedIn": "Signed in as {user}",
+  "@web.attmonk.supportChat.signedIn": {
+    "description": "Identity displayed above the chat. user is the complete Matrix user ID.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "user": {
+        "type": "String",
+        "example": "@person:example.org"
+      }
+    }
+  },
+  "web.attmonk.supportChat.subtitle": "Continue your private conversation here or in Element.",
+  "@web.attmonk.supportChat.subtitle": {
+    "description": "Text below the support chat heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.title": "Support",
+  "@web.attmonk.supportChat.title": {
+    "description": "Page title and navigation label for private agent chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.trustRequired": "Verify this device and the support agent in Element before sending. Only verified devices receive messages.",
+  "@web.attmonk.supportChat.trustRequired": {
+    "description": "Message explaining the encryption trust gate before sending.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.unavailable": "Support chat is unavailable.",
+  "@web.attmonk.supportChat.unavailable": {
+    "description": "State when the server capability or support configuration is disabled.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.undecryptable": "This encrypted message is unavailable on this device.",
+  "@web.attmonk.supportChat.undecryptable": {
+    "description": "Placeholder for a message whose encryption key is unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.unlink": "Unlink Matrix account",
+  "@web.attmonk.supportChat.unlink": {
+    "description": "Button revoking Silo support admission for the current Matrix link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.unlinkHelp": "Unlinking stops agent access. Existing Matrix messages remain in Element.",
+  "@web.attmonk.supportChat.unlinkHelp": {
+    "description": "Explanation shown before unlink confirmation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.unsafeRoom": "Chat is paused because the room privacy or membership changed.",
+  "@web.attmonk.supportChat.unsafeRoom": {
+    "description": "Error when the canonical room is not an encrypted invite-only two-party room.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.verified": "Device verified",
+  "@web.attmonk.supportChat.verified": {
+    "description": "Status confirming the current Matrix device is cryptographically verified.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.verify": "Verify this device",
+  "@web.attmonk.supportChat.verify": {
+    "description": "Button beginning verification with an existing Element device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.verifyHelp": "Open Element on a trusted device and accept the verification request. Compare all three numbers on both devices.",
+  "@web.attmonk.supportChat.verifyHelp": {
+    "description": "Instructions for short authentication string verification using decimal numbers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.verifyPending": "Waiting for your other device.",
+  "@web.attmonk.supportChat.verifyPending": {
+    "description": "Verification status before the other device accepts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.waitingRoom": "Your private room is being prepared.",
+  "@web.attmonk.supportChat.waitingRoom": {
+    "description": "Status shown while waiting for the support worker callback.",
     "x-platforms": [
       "web"
     ]
