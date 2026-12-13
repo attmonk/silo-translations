@@ -111998,9 +111998,30 @@
       "web"
     ]
   },
+  "web.admin.supportChat.access": "Who can use Support?",
+  "@web.admin.supportChat.access": {
+    "description": "Label for the Support Chat eligibility selector.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.accessHelp": "Each account must link its own Matrix identity. Removing access stops new messages without deleting room history.",
+  "@web.admin.supportChat.accessHelp": {
+    "description": "Explanation below Support Chat eligibility.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.supportChat.admissionKey": "Worker-to-Silo key",
   "@web.admin.supportChat.admissionKey": {
     "description": "Label for the credential the worker uses to read Silo configuration and check admission.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.all": "All authenticated users",
+  "@web.admin.supportChat.all": {
+    "description": "Support Chat eligibility option for everyone with a personal login.",
     "x-platforms": [
       "web"
     ]
@@ -112110,6 +112131,13 @@
       "web"
     ]
   },
+  "web.admin.supportChat.groups": "Access groups",
+  "@web.admin.supportChat.groups": {
+    "description": "Group selection for private Support Chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.supportChat.homeserver": "Matrix homeserver URL",
   "@web.admin.supportChat.homeserver": {
     "description": "Label for the HTTPS origin of the Matrix Client-Server API.",
@@ -112152,9 +112180,23 @@
       "web"
     ]
   },
+  "web.admin.supportChat.off": "Disabled",
+  "@web.admin.supportChat.off": {
+    "description": "Support Chat eligibility option that disables chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.supportChat.openElement": "Open Element",
   "@web.admin.supportChat.openElement": {
     "description": "Admin action opening the saved standalone Matrix client for device enrollment.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.pick": "Select at least one user or group.",
+  "@web.admin.supportChat.pick": {
+    "description": "Required selection warning for restricted Support Chat.",
     "x-platforms": [
       "web"
     ]
@@ -112176,6 +112218,13 @@
   "web.admin.supportChat.saved": "Support chat settings saved.",
   "@web.admin.supportChat.saved": {
     "description": "Success status after a support chat configuration save.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.selected": "Selected users or groups",
+  "@web.admin.supportChat.selected": {
+    "description": "Support Chat eligibility option for an explicit list.",
     "x-platforms": [
       "web"
     ]
@@ -112211,6 +112260,13 @@
   "web.admin.supportChat.title": "Support chat",
   "@web.admin.supportChat.title": {
     "description": "Admin settings page title and navigation entry for configuring Matrix support chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.supportChat.users": "Users",
+  "@web.admin.supportChat.users": {
+    "description": "Account selection for private Support Chat.",
     "x-platforms": [
       "web"
     ]
@@ -120059,6 +120115,13 @@
       "web"
     ]
   },
+  "web.attmonk.supportChat.enroll": "Verify SupportBot with Silo",
+  "@web.attmonk.supportChat.enroll": {
+    "description": "Button to verify the enrolled SupportBot public identity through the authenticated Silo session.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.attmonk.supportChat.failed": "Chat could not finish that action. Check your connection and try again.",
   "@web.attmonk.supportChat.failed": {
     "description": "Generic safe error without credentials, provider messages or server payloads.",
@@ -120226,7 +120289,7 @@
       "web"
     ]
   },
-  "web.attmonk.supportChat.trustRequired": "Verify this device and the support agent in Element before sending. Only verified devices receive messages.",
+  "web.attmonk.supportChat.trustRequired": "Verify this device with Element first. Then verify SupportBot through Silo to trust its Matrix identity and allow your signed devices to receive encrypted replies.",
   "@web.attmonk.supportChat.trustRequired": {
     "description": "Message explaining the encryption trust gate before sending.",
     "x-platforms": [
