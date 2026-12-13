@@ -120005,9 +120005,9 @@
       "web"
     ]
   },
-  "web.attmonk.supportChat.compare": "Compare numbers",
+  "web.attmonk.supportChat.compare": "Compare devices",
   "@web.attmonk.supportChat.compare": {
-    "description": "Button starting decimal SAS verification once the other device is ready.",
+    "description": "Button starting SAS verification once the other device is ready.",
     "x-platforms": [
       "web"
     ]
@@ -120108,16 +120108,16 @@
       "web"
     ]
   },
-  "web.attmonk.supportChat.numbersDiffer": "The numbers are different",
+  "web.attmonk.supportChat.numbersDiffer": "They differ",
   "@web.attmonk.supportChat.numbersDiffer": {
     "description": "Button rejecting a SAS verification mismatch.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.attmonk.supportChat.numbersMatch": "The numbers match",
+  "web.attmonk.supportChat.numbersMatch": "They match",
   "@web.attmonk.supportChat.numbersMatch": {
-    "description": "Button confirming that the SAS numbers match the trusted device.",
+    "description": "Button confirming that the SAS emoji or numbers match the trusted device.",
     "x-platforms": [
       "web"
     ]
@@ -120282,9 +120282,9 @@
       "web"
     ]
   },
-  "web.attmonk.supportChat.verifyHelp": "Open Element on a trusted device and accept the verification request. Compare all three numbers on both devices.",
+  "web.attmonk.supportChat.verifyHelp": "Open Element on a trusted device and accept the verification request. Compare all seven emoji in order or all three numbers on both devices. Only confirm if the full sequence matches.",
   "@web.attmonk.supportChat.verifyHelp": {
-    "description": "Instructions for short authentication string verification using decimal numbers.",
+    "description": "Instructions for short authentication string verification using emoji or decimal numbers.",
     "x-platforms": [
       "web"
     ]
