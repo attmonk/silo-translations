@@ -120054,6 +120054,76 @@
       "web"
     ]
   },
+  "web.attmonk.supportChat.nativeTab": "Chat with SupportBot",
+  "@web.attmonk.supportChat.nativeTab": {
+    "description": "Silo profile support chat. nativeTab label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.matrixTab": "Encrypted Matrix chat",
+  "@web.attmonk.supportChat.matrixTab": {
+    "description": "Silo profile support chat. matrixTab label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.nativeNotice": "You’re chatting with an AI assistant. Silo and SupportBot process this text outside Matrix encryption. Silo keeps this profile’s chat for 30 days. Don’t share passwords or access codes.",
+  "@web.attmonk.supportChat.nativeNotice": {
+    "description": "Silo profile support chat. nativeNotice label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.clearNative": "Clear conversation",
+  "@web.attmonk.supportChat.clearNative": {
+    "description": "Silo profile support chat. clearNative label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.confirmClear": "Clear this profile’s Silo conversation and start fresh? Your Matrix chat will stay unchanged.",
+  "@web.attmonk.supportChat.confirmClear": {
+    "description": "Silo profile support chat. confirmClear label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.thinking": "SupportBot is replying…",
+  "@web.attmonk.supportChat.thinking": {
+    "description": "Silo profile support chat. thinking label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.waitingFailed": "No reply was confirmed. Refresh to check the conversation.",
+  "@web.attmonk.supportChat.waitingFailed": {
+    "description": "Silo profile support chat. waitingFailed label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.nativeName": "SupportBot",
+  "@web.attmonk.supportChat.nativeName": {
+    "description": "Silo profile support chat. nativeName label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.nativeYou": "You",
+  "@web.attmonk.supportChat.nativeYou": {
+    "description": "Silo profile support chat. nativeYou label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.attmonk.supportChat.nativeIntro": "What can I help you with?",
+  "@web.attmonk.supportChat.nativeIntro": {
+    "description": "Silo profile support chat. nativeIntro label or message for the private chat screen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.attmonk.supportChat.browserUnavailable": "This browser cannot safely open encrypted chat. Use Element instead.",
   "@web.attmonk.supportChat.browserUnavailable": {
     "description": "Message when secure-context storage or browser locks are unavailable.",
